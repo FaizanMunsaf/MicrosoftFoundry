@@ -1,6 +1,5 @@
 ## Deploying A2A Agent in Azure Container Apps (ACA)
 
-![A2A_to_ACA](./Assets/A2A_to_ACA.png)
 
 ### Lab Overview
 In this lab, you will deploy the A2A Agent within an Azure Container App (ACA) environment. This setup allows for scalable and managed deployment of the A2A Agent, enabling it to interact with other services in your Azure ecosystem or the internet.

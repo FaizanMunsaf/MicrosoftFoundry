@@ -1,10 +1,8 @@
 # Microsoft Foundry: agent notebooks
 
-![Microsoft Foundry](./assets/microsoft_foundry.png)
-
 **Study workspace for building agents on Microsoft Foundry (Azure AI Foundry): Agent Service tools, the Microsoft Agent Framework, agent-to-agent (A2A) messaging, MCP and multi-agent workflows.**
 
-Learning repo: notebooks, scripts and lab notes collected while working through Microsoft Foundry labs and tutorials. Each folder covers one feature.
+Learning repo: notebooks, scripts and lab notes from working through the Microsoft Foundry labs by [kuljotSB/MicrosoftFoundry](https://github.com/kuljotSB/MicrosoftFoundry) (credit to the original author), run and adapted in my own Azure setup. Each folder covers one feature.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure_AI_Foundry-0078D4?logo=microsoftazure&logoColor=white)
